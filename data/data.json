@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "1772613855.606303",
+      "name": "\"Alice\"",
+      "email": "\"alice@email.com\"",
+      "created_at": "2026-03-04T11:44:15.606351",
+      "projects": [
+        {
+          "id": "1772613867.589944",
+          "title": "\"Website\"",
+          "description": "\"Company",
+          "due_date": "2024-12-31",
+          "created_at": "2026-03-04T11:44:27.589969",
+          "tasks": [
+            {
+              "id": "1772613881.117669",
+              "title": "\"Design\"",
+              "assigned_to": "\"Alice\"",
+              "status": "pending",
+              "created_at": "2026-03-04T11:44:41.117690",
+              "completed_at": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "last_updated": "2026-03-04T11:48:09.973572"
+}
